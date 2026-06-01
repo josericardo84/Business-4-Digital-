@@ -1,0 +1,6 @@
+{
+  "name": "Business 4 Digital",
+  "description": "Consultoria premium de crescimento e aquisição de clientes para negócios locais na Baixada Santista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
